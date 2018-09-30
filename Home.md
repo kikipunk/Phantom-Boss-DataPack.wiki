@@ -10,6 +10,6 @@
 
 ## Downloads
 
-Now on curseforge! [https://minecraft.curseforge.com/projects/phantom_boss-datapack](https://minecraft.curseforge.com/projects/phantom_boss-datapack)
+Now on curseforge! [https://minecraft.curseforge.com/projects/phantom-boss-datapack](https://minecraft.curseforge.com/projects/phantom-boss-datapack)
 
 ## Video
